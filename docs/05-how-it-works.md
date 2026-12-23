@@ -1,10 +1,10 @@
 # How the project works
 
 1. `src/data/matter.ts` defines fictional documents and attributed assertions. Source references connect each assertion to the account that records it. They are fields within one matter record, not separate graph edges.
-2. `npm run seed` writes that matter to SurrealDB. The local example uses a temporary in-memory database.
-3. `src/data/database.ts` retrieves the record. `src/mastra/tools/matter-tool.ts` makes that retrieval available to the agent as a read-only tool.
-4. `src/mastra/agents/matter-agent.ts` defines the model, instructions and tool. Mastra Studio supplies a local interface for interacting with it.
-5. `test/matter.test.ts` checks references and keeps two sample claims distinct. It does not test the model, database or legal correctness.
+2. `npm run seed` writes that matter to the selected SurrealDB database. The local example uses a temporary in-memory database; the cloud path stores it in your cloud instance.
+3. `src/data/database.ts` retrieves the record. During the exercise you finish `src/mastra/tools/matter-tool.ts` to expose that retrieval as a read-only agent tool.
+4. During the exercise you complete `src/mastra/agents/matter-agent.ts`: register the tool and write the evidence instructions. Mastra Studio supplies a local browser interface for interacting with it.
+5. `test/matter.test.ts` checks references and keeps two sample claims distinct. It does not test the model, database or legal correctness. The [reference solution](../reference/README.md) supplies example completed tool and agent files.
 
 The agent decides whether to call its tool; instructions encourage retrieval but cannot guarantee it. Source references are data passed to a model, not automatic proof that its citations are accurate. Ask a human to check the source. No real data, production deployment, access control or legal advice is supported.
 

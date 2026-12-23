@@ -4,7 +4,7 @@ If you have not yet set up your accounts, start with [accounts, tools and costs]
 
 ## What you are making
 
-A fictional software dispute is stored in SurrealDB. A Mastra agent has a tool that reads it. You ask questions in Mastra Studio and check its answers against the source records. You will change the project yourself in the [next guide](02-build-and-challenge.md).
+A fictional software dispute is stored in SurrealDB. You will build a tool that reads it, connect the tool to a Mastra agent, and write instructions for handling evidence. You then test the agent in Mastra Studio. The agent is deliberately incomplete when you first open it.
 
 Allow a few hours, or work in short sessions. You can pause after each checkpoint. You don't need to understand everything before you begin.
 
@@ -68,11 +68,7 @@ npm test
 npm run dev
 ```
 
-Open the local URL printed by Mastra. Select **LAWV Matter Agent**. Try:
-
-> What is disputed about the delivery date? Cite the documents.
-
-**Checkpoint:** The agent should distinguish Maya's and Alex's positions, mention that the signed agreement does not state a fixed date, and point you to relevant document references. Read the documents yourself in [the matter](03-the-matter.md). An answer can be inaccurate even if it looks convincing.
+Open the local URL printed by Mastra. Select **LAWV Matter Agent**. **Checkpoint:** Studio opens and shows the agent. Its tool and evidence instructions are intentionally incomplete, so it cannot yet answer questions about the matter reliably. Keep the servers running and follow the [guided build](02-build-and-challenge.md) to finish it.
 
 The database is temporary. If you close its terminal, start it again and rerun `npm run seed`. Seeding replaces the sample record, so your database changes will be reset. To stop a terminal process, press Ctrl+C.
 

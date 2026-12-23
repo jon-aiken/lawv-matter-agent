@@ -74,9 +74,9 @@ npm run dev
 ```
 
 3. Open the **Studio** address printed in the terminal, normally `http://localhost:4111`. This is a browser interface served by your local project, not the hosted Mastra Platform dashboard. Choose **LAWV Matter Agent**.
-4. Ask: “What is disputed about the delivery date? Cite the sources.” Open the tool call to see what the agent retrieved. Return to SurrealDB Studio and compare the answer with the stored documents.
+4. The starter agent is incomplete. Follow the [guided build](02-build-and-challenge.md) to implement its tool and evidence instructions. Then ask: “What is disputed about the delivery date? Cite the sources.” Open the tool call to see what the agent retrieved. Return to SurrealDB Studio and compare the answer with the stored documents.
 
-**Checkpoint:** You have a Mastra account, a working agent in local Mastra Studio, and its matter in SurrealDB Cloud. Signing into Mastra Platform does not connect or upload this agent by itself.
+**Checkpoint:** You have a Mastra account, your agent in local Mastra Studio (after completing the guided build), and its matter in SurrealDB Cloud. Signing into Mastra Platform does not connect or upload this agent by itself.
 
 ## 5. Hosted Mastra Studio: a further project
 

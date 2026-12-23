@@ -2,7 +2,7 @@
 
 ### A LAWV AI learning project
 
-Build an agent that examines a fictional dispute, retrieves the matter from a database and helps you explore competing accounts and their sources. You will use **Mastra**, **SurrealDB**, TypeScript and GitHub while learning how legal knowledge becomes a working system.
+Build an agent that examines a fictional dispute, retrieves the matter from a database and helps you explore competing accounts and their sources. The starter is deliberately incomplete: you will implement the retrieval tool, connect it to the agent and write its evidence-handling instructions. You will use **Mastra**, **SurrealDB**, TypeScript and GitHub while learning how legal knowledge becomes a working system.
 
 **Who is this for?** Lawyers, paralegals, legal graduates and curious beginners. No prior programming experience required, but allow time to learn the basics and troubleshoot. The core project may take a few hours; the exercises are designed to be spread over several sessions.
 
@@ -37,10 +37,10 @@ npm test
 npm run dev
 ```
 
-Open the local Mastra Studio URL displayed in the terminal. Select **LAWV Matter Agent** and ask: “What is disputed about the delivery date? Cite your sources.” The database is in memory: after stopping and restarting it, run `npm run seed` again. Seeding resets the sample matter.
+Open the local Mastra Studio URL displayed in the terminal. The agent is intentionally incomplete at first. Follow the [guided build](docs/02-build-and-challenge.md) to implement the tool and instructions before asking it about the matter. The database is in memory: after stopping and restarting it, run `npm run seed` again. Seeding resets the sample matter.
 
 ## Your first question
 
 > The agreement does not specify a fixed date. Maya says 1 June was fixed; Alex says it was conditional. How should your system represent all three without quietly choosing one as the truth?
 
-The starter project is deliberately small. You can read and change the data, the retrieval tool and the agent's instructions. See the challenges for guided changes and a reference implementation.
+The starter provides the fictional data, database connection and an incomplete agent and tool. You build the missing behaviour in the [guided exercises](docs/02-build-and-challenge.md). A separate [reference solution](reference/README.md) is available if you need help or want to compare your work.
