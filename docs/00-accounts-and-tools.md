@@ -1,5 +1,7 @@
 # Before you begin: accounts, tools and costs
 
+Use the [ordered builder checklist](00-builder-checklist.md) to track your progress through this guide and the rest of the project.
+
 You do not need to be a programmer to start. This is a real engineering project, though, and some steps will be unfamiliar. Allow several short sessions. Installing the tools and opening your first working agent may take a few hours, especially if this is your first time using a terminal. Pause at any checkpoint and come back later.
 
 ## What you are putting together

@@ -12,6 +12,10 @@ Build an agent that examines a fictional dispute, retrieves the matter from a da
 
 ## Start here
 
+**New to building? Begin with the [ordered builder checklist](docs/00-builder-checklist.md).** It tells you what to do, in which order, and how to recognise each checkpoint. You can work through it across several sessions.
+
+The detailed guides are:
+
 1. [Set up your accounts and understand the tools](docs/00-accounts-and-tools.md).
 2. [Follow the beginner’s setup and build guide](docs/01-start-here.md).
 3. [Work through the engineering challenges](docs/02-build-and-challenge.md).

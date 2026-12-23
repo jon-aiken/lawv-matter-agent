@@ -1,5 +1,7 @@
 # Start here: your first legal matter agent
 
+Keep the [ordered builder checklist](00-builder-checklist.md) open while you work.
+
 If you have not yet set up your accounts, start with [accounts, tools and costs](00-accounts-and-tools.md). That guide explains Codex, GitHub, Mastra, SurrealDB and API billing.
 
 ## What you are making
