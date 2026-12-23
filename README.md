@@ -18,6 +18,9 @@ Build an agent that examines a fictional dispute, retrieves the matter from a da
 4. [Read the fictional matter](docs/03-the-matter.md).
 5. [Use the testing checklist](docs/04-test-the-agent.md).
 6. [Explore the architecture and next steps](docs/05-how-it-works.md).
+7. [Connect SurrealDB Cloud and explore the visual tools](docs/06-cloud-and-studio.md).
+
+**Want to see your matter in a dashboard?** Follow the [cloud and visual Studio guide](docs/06-cloud-and-studio.md). This new, not-yet-verified cloud path is designed to connect the agent to your SurrealDB Cloud instance and shows how to inspect the data. Mastra Studio runs in your browser locally; a Mastra account alone does not deploy the agent.
 
 ## Quick start for experienced developers
 
