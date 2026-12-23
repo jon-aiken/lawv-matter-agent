@@ -14,7 +14,7 @@ A single record keeps setup and retrieval understandable. It also has limits: re
 
 ## Where memory fits
 
-This example stores matter data in SurrealDB; it does not configure persistent chat memory or use the optional SurrealDB Mastra storage adapter. An agent remembering a conversation is different from recording an attributed claim and its source. If you add memory, test how it affects an agent's treatment of disputed statements.
+The core exercise stores matter data in SurrealDB; it does not configure persistent chat memory or use the optional SurrealDB Mastra storage adapter. The [knowledge and memory exercise](07-knowledge-and-memory.md) adds a separate explicit single-note memory tool backed by SurrealDB; it is not automatic conversation history. An agent remembering a conversation is different from recording an attributed claim and its source. If you add memory, test how it affects an agent's treatment of disputed statements.
 
 ## Further reading
 

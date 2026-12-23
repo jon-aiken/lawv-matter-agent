@@ -1,0 +1,5 @@
+concept_id,preferred_label,definition,alternate_labels,broader_concept,scope_note
+claim,Claim,A statement made by a person that may be disputed,assertion,,A claim is not automatically established fact
+party,Party,A person or organisation involved in a matter,participant,,Distinguish people from organisations
+source,Source,A record from which information can be inspected,document,,A source may record a claim without proving it
+delivery_date,Delivery date,The date on which delivery is said to be due,deadline,,Consider whether a date is firm or conditional

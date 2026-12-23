@@ -115,6 +115,10 @@ If Git asks for a name or email, follow its setup instructions. If GitHub authen
 
 The [reference solution](../reference/README.md) provides complete examples of the tool and agent files. It is one possible implementation, not the only right answer. Compare its instructions and choices with yours. Model output varies, so repeat the manual checks even if you use the solution.
 
+## Continue: knowledge and memory
+
+Next, follow [Build the agent’s knowledge and memory](07-knowledge-and-memory.md) to develop a vocabulary, thesaurus, taxonomy, ontology, metadata, graph and explicit SurrealDB memory.
+
 ## Further challenges
 
 - Model people, documents and assertions as separate database records with relationships.
