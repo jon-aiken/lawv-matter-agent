@@ -47,12 +47,12 @@ Codex can be wrong. Ask it to explain each change, review what it proposes, and 
 
 **Checkpoint:** You have API access and understand that each agent run may incur a charge. Creating a ChatGPT account alone does not give the agent API access.
 
-## Step 4: explore the other platforms if you wish
+## Step 4: create your SurrealDB and Mastra accounts
 
-You asked for a hands-on build, so the core guide runs the database and agent on your own computer. If you would like to become familiar with the vendors too:
+You asked for a hands-on build, so the core guide runs the database and agent on your own computer. Create these accounts so you can explore the visual tools:
 
-- **SurrealDB:** Visit [SurrealDB](https://surrealdb.com/) and follow the link to sign up or sign in to its cloud/Studio service. Verify your account as prompted. You do not need to create a cloud instance or enter payment details for the local exercise.
-- **Mastra:** Visit [Mastra Platform](https://projects.mastra.ai/) and follow the account-creation prompts if you want to explore it. You do not need to create a hosted project, gateway key or deployment for the local exercise.
+- **SurrealDB:** Visit [SurrealDB](https://surrealdb.com/) and follow the link to sign up or sign in to its cloud/Studio service. Verify your account as prompted. The [cloud and visual Studio guide](06-cloud-and-studio.md) walks you through creating a free instance and connecting the project.
+- **Mastra:** Visit [Mastra Platform](https://projects.mastra.ai/) and follow the account-creation prompts. You will use local Mastra Studio in a browser to test the agent; a hosted project, gateway key or deployment is a separate step.
 
 Don't enter the sample root credentials or fictional exercise data into a cloud service unless you deliberately choose to explore that service and understand its configuration. Free tiers and availability can change; check before provisioning or upgrading.
 
@@ -66,4 +66,4 @@ Don't enter the sample root credentials or fictional exercise data into a cloud 
 - **Environment file (`.env`):** a local configuration file that can contain secrets. This project is set up to keep it out of Git.
 - **Model:** the AI service that produces responses. **Agent:** the software around the model, including its instructions and tools.
 
-Next: [install the tools and start your agent](01-start-here.md).
+Next: [install the tools and start your agent](01-start-here.md). To put the fictional matter in your SurrealDB dashboard, follow [the cloud and visual Studio guide](06-cloud-and-studio.md).
