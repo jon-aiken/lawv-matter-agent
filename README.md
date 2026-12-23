@@ -12,11 +12,12 @@ Build an agent that examines a fictional dispute, retrieves the matter from a da
 
 ## Start here
 
-1. [Follow the beginner's setup and build guide](docs/01-start-here.md).
-2. [Work through the engineering challenges](docs/02-build-and-challenge.md).
-3. [Read the fictional matter](docs/03-the-matter.md).
-4. [Use the testing checklist](docs/04-test-the-agent.md).
-5. [Explore the architecture and next steps](docs/05-how-it-works.md).
+1. [Set up your accounts and understand the tools](docs/00-accounts-and-tools.md).
+2. [Follow the beginner’s setup and build guide](docs/01-start-here.md).
+3. [Work through the engineering challenges](docs/02-build-and-challenge.md).
+4. [Read the fictional matter](docs/03-the-matter.md).
+5. [Use the testing checklist](docs/04-test-the-agent.md).
+6. [Explore the architecture and next steps](docs/05-how-it-works.md).
 
 ## Quick start for experienced developers
 
