@@ -43,6 +43,10 @@ Copy `.env.example` to a new file named `.env` in the project folder. On macOS u
 
 Create an API key through [OpenAI's developer platform](https://platform.openai.com/) and check billing, usage limits and model access. Your key is private: don't paste it into a chat, screenshot or GitHub. The `.gitignore` file excludes `.env`; verify before every commit. Never change the sample root database password to a real password and never expose this local database publicly.
 
+## Choose local or cloud
+
+The steps below use a temporary local database and a browser-based Mastra Studio. If you want your fictional matter visible in your SurrealDB Cloud dashboard, complete steps 1–3 above, then follow the [cloud and visual Studio guide](06-cloud-and-studio.md) instead of starting the local database.
+
 ## 4. Start the database
 
 Open a **second terminal window** and run:
