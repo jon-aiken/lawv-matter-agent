@@ -1,7 +1,7 @@
 // All names, organisations and documents in this file are fictional.
 export const matter = {
   title: 'Harbour Studio and Northstar Digital',
-  description: 'A fictional dispute about a software project and an unpaid invoice.',
+  description: 'A fictional dispute about a software project and an invoice.',
   people: [
     { name: 'Maya Reed', role: 'Founder, Harbour Studio (client)' },
     { name: 'Alex Stone', role: 'Director, Northstar Digital (agency)' },
