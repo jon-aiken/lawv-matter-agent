@@ -73,6 +73,7 @@ The database is temporary. If you close its terminal, start it again and rerun `
 ## Troubleshooting
 
 - **Database connection refused:** check the second terminal is running, and the URL and port in `.env` match it. Run `npm run seed` again.
+- **A database command or tool remains running:** open a third terminal in the project folder and run `node --import tsx scripts/diagnose-database.ts`. If it stops at connecting, start the local database in its own terminal, leave it running and run `npm run seed` again. The diagnostic stops after 15 seconds.
 - **Expected one fictional matter:** start the database and run `npm run seed`.
 - **API authentication, model or billing error:** check the API key, billing and model access in your provider account. A consumer chat subscription is separate from API billing. Restart the dev server after changing `.env`.
 - **Packages fail to install:** check the Node version and internet connection, then retry `npm ci`. Don't paste API keys into error reports.
