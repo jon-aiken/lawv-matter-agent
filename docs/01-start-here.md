@@ -1,5 +1,7 @@
 # Start here: your first legal matter agent
 
+If you have not yet set up your accounts, start with [accounts, tools and costs](00-accounts-and-tools.md). That guide explains Codex, GitHub, Mastra, SurrealDB and API billing.
+
 ## What you are making
 
 A fictional software dispute is stored in SurrealDB. A Mastra agent has a tool that reads it. You ask questions in Mastra Studio and check its answers against the source records. You will change the project yourself in the [next guide](02-build-and-challenge.md).
@@ -25,7 +27,7 @@ Each should return a version. If a command is not found, restart the terminal af
 
 ## 2. Get your own copy
 
-On GitHub, open this repository and select **Fork** to create your own copy. On your fork, select **Code**, copy its HTTPS URL and replace `YOUR-FORK-URL` below with it:
+On GitHub, open [the LAWV repository](https://github.com/jon-aiken/lawv-matter-agent) and select **Fork** to create your own copy. Accept the default name unless you have a reason to change it, then select **Create fork**. On your fork, select **Code**, choose **HTTPS**, copy its URL and replace `YOUR-FORK-URL` below with it. For example, a URL looks like `https://github.com/YOUR-USERNAME/lawv-matter-agent.git` (use your own username):
 
 ```bash
 git clone YOUR-FORK-URL
@@ -33,7 +35,7 @@ cd lawv-matter-agent
 npm ci
 ```
 
-The `cd` command enters the downloaded folder. `npm ci` installs the exact dependency versions in the lockfile. Open the folder in your editor. If your fork has a different repository name, substitute that name in the `cd` command.
+The `cd` command enters the downloaded folder. `npm ci` installs the exact dependency versions in the lockfile. Open the folder in your editor using **File → Open Folder**. If your fork has a different repository name, substitute that name in the `cd` command. If you use Codex, select this same folder as its working folder. Ask it to explain what it finds before making changes.
 
 ## 3. Configure the project
 
@@ -49,11 +51,11 @@ Open a **second terminal window** and run:
 surreal start --bind 127.0.0.1:8000 --user root --pass root memory
 ```
 
-Leave it running. This starts a temporary database on your own computer. If port 8000 is in use, stop the conflicting service or use a different port in both this command and `SURREAL_URL` in `.env`. The sample credentials are strictly for this isolated fictional exercise.
+Leave that window open and running; do not type the next commands into it. This starts a temporary database on your own computer. If port 8000 is in use, stop the conflicting service or use a different port in both this command and `SURREAL_URL` in `.env`. The sample credentials are strictly for this isolated fictional exercise.
 
 ## 5. Load the matter and start the agent
 
-Return to your first terminal, in the project folder:
+Return to your first terminal, in the project folder. Enter each command below separately, and wait for it to finish before entering the next. The last command stays running:
 
 ```bash
 npm run seed
