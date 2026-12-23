@@ -2,6 +2,10 @@
 
 The repository starts with a working reference implementation so you can get an early result. The exercises below ask you to modify it; compare your work with the existing code. Save a checkpoint in Git after each exercise. You can ask a coding assistant to explain code, but inspect what it changes and never share API keys.
 
+## Working with Codex
+
+If you chose to use Codex, open the project folder and try this first: **“Explain `src/mastra/agents/matter-agent.ts` line by line in plain English. Do not change anything.”** For a task, say: **“Help me add one fictional assertion in `src/data/matter.ts`. Explain your changes and how we can check them. Do not use real client data.”** Read the proposed changes, run the checks and decide whether to keep them. Never give Codex your API key or paste the contents of `.env`.
+
 ## 1. Inspect and change the agent
 
 Open `src/mastra/agents/matter-agent.ts`. Find its name, instructions, model and tool. Change its name to something of your own. Add an instruction asking it to separate **what a document says** from **what a person asserts**. Restart the server if necessary.
